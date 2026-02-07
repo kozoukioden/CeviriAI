@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# User specific / Instructions
+*.txt
+!requirements.txt
+ceviri.code-workspace
+.gemini/
+whisper_transcribe.py

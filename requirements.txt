@@ -1,0 +1,12 @@
+customtkinter
+openai-whisper
+torch
+moviepy
+pdf2docx
+docx2pdf
+python-docx
+python-pptx
+deep_translator
+packaging
+darkdetect
+pillow
